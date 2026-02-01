@@ -1,0 +1,66 @@
+# Network Fundamentals (TryHackMe)
+
+## About
+
+This task covers fundamental networking concepts that are essential for cybersecurity and SOC work. The goal was to gain a foundational understanding of how networks operate, what components are involved, and how data moves through networks.
+
+### Topics Covered
+
+- What is Networking
+- Introduction to LAN
+- OSI Model
+- Packets & Frames
+- Extending Your Network (Routers, Switches, VPNs)
+
+---
+
+## What is Networking
+
+Networking is the practice of connecting systems so they can communicate and share information. In cybersecurity, networking forms the backbone of how devices interact and how threats can propagate.
+
+Key points:
+- Networks allow communication between multiple devices.
+- They use structured protocols and addressing to move data.
+- Understanding networking is critical for incident analysis, intrusion detection, and defensive monitoring.
+
+> Networking is what makes modern distributed computing, internet communications, and remote access possible.
+
+---
+
+## Introduction to LAN
+
+**LAN (Local Area Network)** is a network that connects devices within a small geographic area like a home, office, or building.
+
+Key components:
+- **NIC (Network Interface Card):** Hardware that allows a device to connect to a network.
+- **Switch:** Connects devices within the LAN at Layer 2 (MAC level).
+- **MAC Address:** Hardware address used to identify devices on the local network.
+
+Important aspects:
+- Typically high speed and low latency.
+- Devices on a LAN can communicate directly using Ethernet frames.
+
+---
+
+## OSI Model
+
+The OSI Model is a conceptual framework used to understand how networks function in a layered approach.
+
+| Layer | Name | Function |
+|-------|------|----------|
+| 7     | Application | Interfaces with software applications (HTTP, DNS, etc.) |
+| 6     | Presentation | Data formatting, encryption, compression |
+| 5     | Session | Session management between hosts |
+| 4     | Transport | Connection reliability and transport (TCP/UDP) |
+| 3     | Network | Routing and addressing (IP) |
+| 2     | Data Link | MAC addressing and framing |
+| 1     | Physical | Electrical/optical transmission of bits |
+
+In cybersecurity, understanding the OSI model helps explain where attacks occur and where security controls like firewalls operate.
+
+---
+
+## Packets & Frames
+
+Networking breaks data into structured blocks for transmission:
+
